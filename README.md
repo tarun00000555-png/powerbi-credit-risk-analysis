@@ -127,28 +127,28 @@ Includes:
 ## 📷 Dashboard Preview
 
 ### Real Risk Visual
-![Real Risk](Screenshots/real-risk.png)
+![Real Risk](real-risk.png)
 
 ### Risk Stratification
-![Risk Stratification](Screenshots/risk-stratification.png)
+![Risk Stratification](risk-stratification.png)
 
 ### Borrower & State Concentration
-![Concentration](Screenshots/borrower-state-concentration.png)
+![Concentration](borrower-state-concentration.png)
 
 ### Vehicle Type & Make
-![Vehicle Analysis](Screenshots/vehicle-type-make.png)
+![Vehicle Analysis](vehicle-type-make.png)
 
 ### HHI & OC/IC
-![HHI](Screenshots/hhi-oc-ic.png)
+![HHI](hhi-oc-ic.png)
 
 ### DPD Roll Rates
-![DPD Roll Rates](Screenshots/dpd-roll-rates.png)
+![DPD Roll Rates](dpd-roll-rates.png)
 
 ### Vintage Analysis
-![Vintage](Screenshots/vintage-analysis.png)
+![Vintage](vintage-analysis.png)
 
 ### IFRS 9 ECL
-![IFRS 9 ECL](Screenshots/ifrs9-ecl.png)
+![IFRS 9 ECL](ifrs9-ecl.png)
 
 ## 👨‍💻 Skills Demonstrated
 
